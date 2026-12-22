@@ -10,7 +10,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: xcodebuild -version
-      - run: bash build-dmg.sh
+      - name: Build
+        run: |
+          set -o pipefail
+          bash build-dmg.sh 2>&1 | tee build.log || {
+            grep -E 'error:|error |Unable|damaged' build.log | sort -u | head -n 9 | sed 's/^/::error::/'
+            exit 1
+          }
       - uses: actions/upload-artifact@v4
         with:
           name: PreviewWindow-dmg

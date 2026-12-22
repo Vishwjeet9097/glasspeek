@@ -1934,12 +1934,6 @@
 				minimumVersion = 1.1.0;
 			};
 		};
-			isa = XCRemoteSwiftPackageReference;
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 2.6.3;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -1967,8 +1961,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = BBBD4AF62C8D71560074FFCF /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */;
 			productName = ConfettiSwiftUI;
-		};
-			isa = XCSwiftPackageProductDependency;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
