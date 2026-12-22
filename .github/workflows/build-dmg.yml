@@ -19,6 +19,6 @@ jobs:
           }
       - uses: actions/upload-artifact@v4
         with:
-          name: PreviewWindow-dmg
-          path: dist/PreviewWindow.dmg
+          name: HoverDoor-dmg
+          path: dist/HoverDoor.dmg
           if-no-files-found: error
