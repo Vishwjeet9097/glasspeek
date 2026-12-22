@@ -3,7 +3,7 @@ import SwiftUI
 
 class SettingsManager: NSObject, ObservableObject {
     private var settingsWindowController: NSWindowController?
-    init() {
+    override init() {
         super.init()
     }
 
